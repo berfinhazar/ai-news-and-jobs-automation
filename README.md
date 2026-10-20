@@ -77,7 +77,7 @@ Yapay zekâ haberlerini ve AI/ML iş ilanlarını otomatik olarak toplayan, anal
    - `item_type`
    - `title`
    - `sent_date`
-6. API adreslerini, filtreleri ve model ayarlarını kontrol et.
+6. API adreslerini, filtreleri ve model ayarlarını kontrol et. `Load Sent History` ve `Save Sent History` düğümlerinde aynı Data Table'ın seçildiğini doğrula.
 7. Workflow'u önce manuel çalıştırarak test et.
 8. Test başarılı olduktan sonra workflow'u etkinleştir.
 
