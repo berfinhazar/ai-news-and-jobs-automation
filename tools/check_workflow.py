@@ -10,7 +10,17 @@ def validate_workflow(workflow):
         return ["Expected an export with a nodes list."]
     if not workflow["nodes"]:
         return ["The export contains no nodes."]
-    return []
+    failures = []
+    node_names = set()
+    for index, node in enumerate(workflow["nodes"], start=1):
+        name = node.get("name") if isinstance(node, dict) else None
+        if not isinstance(name, str) or not name.strip():
+            failures.append(f"Node {index} has no name.")
+            continue
+        if name in node_names:
+            failures.append(f"Duplicate node name: {name}")
+        node_names.add(name)
+    return failures
 
 
 def main():
