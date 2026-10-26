@@ -106,6 +106,10 @@ Zamanlayıcıyı etkinleştirmeden önce Gmail düğümündeki alıcıyı kendi 
 
 Workflow ayrıca seçili şirketlerin kariyer API'lerini de kullanır.
 
+## Yinelenen içerikleri kontrol etme
+
+Manuel denemede gönderilmiş bir haberin veya ilanın `item_key` değerini tablodan kontrol et. Sonraki çalıştırmada aynı kaynak öğesi tekrar gelirse filtre adımının bu öğeyi elediğini doğrula.
+
 ## Güvenlik
 
 - API anahtarlarını, şifreleri ve OAuth bilgilerini herkese açık paylaşma.
