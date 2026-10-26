@@ -110,6 +110,10 @@ Workflow ayrıca seçili şirketlerin kariyer API'lerini de kullanır.
 
 Manuel denemede gönderilmiş bir haberin veya ilanın `item_key` değerini tablodan kontrol et. Sonraki çalıştırmada aynı kaynak öğesi tekrar gelirse filtre adımının bu öğeyi elediğini doğrula.
 
+### Bülten ulaşmazsa
+
+n8n çalıştırma kaydında `Send Digest Email` düğümünü aç. Gmail kimlik bilgisini, alıcı adresini ve düğümün hata çıktısını kontrol et.
+
 ## Güvenlik
 
 - API anahtarlarını, şifreleri ve OAuth bilgilerini herkese açık paylaşma.
