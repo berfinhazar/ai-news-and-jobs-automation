@@ -79,7 +79,7 @@ Yapay zekâ haberlerini ve AI/ML iş ilanlarını otomatik olarak toplayan, anal
    - `sent_date`
 6. API adreslerini, filtreleri ve model ayarlarını kontrol et. `Load Sent History` ve `Save Sent History` düğümlerinde aynı Data Table'ın seçildiğini doğrula.
 7. Workflow'u önce manuel çalıştırarak test et.
-8. Test başarılı olduktan sonra workflow'u etkinleştir.
+8. Etkinleştirmeden önce workflow'un saat dilimini kontrol et. Bülteni İstanbul saatiyle 08.00'de almak için saat dilimi olarak `Europe/Istanbul` kullan.
 
 > **Not:** API erişimi, kimlik bilgileri ve n8n sürümüne bağlı olarak bazı ayarların güncellenmesi gerekebilir.
 
