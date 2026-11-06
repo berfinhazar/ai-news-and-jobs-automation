@@ -20,6 +20,30 @@ def validate_workflow(workflow):
         if name in node_names:
             failures.append(f"Duplicate node name: {name}")
         node_names.add(name)
+    connections = workflow.get("connections")
+    if not isinstance(connections, dict):
+        return failures + ["Expected a connections object."]
+
+    for source, outputs in connections.items():
+        if source not in node_names:
+            failures.append(f"Unknown connection source: {source}")
+        if not isinstance(outputs, dict):
+            failures.append(f"Invalid output configuration: {source}")
+            continue
+        for output, ports in outputs.items():
+            if not isinstance(ports, list):
+                failures.append(f"Invalid output ports: {source}.{output}")
+                continue
+            for port in ports:
+                if port is None:
+                    continue
+                if not isinstance(port, list):
+                    failures.append(f"Invalid output port: {source}.{output}")
+                    continue
+                for edge in port:
+                    target = edge.get("node") if isinstance(edge, dict) else None
+                    if not isinstance(target, str) or target not in node_names:
+                        failures.append(f"Unknown target from {source}: {target}")
     return failures
 
 
