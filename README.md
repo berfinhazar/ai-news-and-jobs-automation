@@ -83,6 +83,16 @@ Yapay zekâ haberlerini ve AI/ML iş ilanlarını otomatik olarak toplayan, anal
 
 > **Not:** API erişimi, kimlik bilgileri ve n8n sürümüne bağlı olarak bazı ayarların güncellenmesi gerekebilir.
 
+### JSON dosyasını yerelde kontrol etme
+
+İçe aktarmadan önce proje kökünde Python 3 ile dışa aktarımı kontrol edebilirsin:
+
+```bash
+python3 tools/check_workflow.py "AI Haberleri ve İş İlanları Workflow.json"
+```
+
+Araç düğüm adlarını ve bağlantıların mevcut düğümlere işaret ettiğini kontrol eder. n8n veya Gmail'e bağlanmaz.
+
 ### İlk gönderimi doğrulama
 
 Zamanlayıcıyı etkinleştirmeden önce Gmail düğümündeki alıcıyı kendi test adresinle değiştir. İş akışını manuel çalıştırıp e-postanın ulaştığını ve gönderilen içeriklerin `ai_digest_sent_items` tablosuna kaydedildiğini kontrol et.
